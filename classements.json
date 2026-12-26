@@ -1,0 +1,208 @@
+{
+ "netflix": {
+  "semaine": "2026-12-20",
+  "films": [
+   {
+    "rang": 1,
+    "titre": "Proxies",
+    "semaines": 2
+   },
+   {
+    "rang": 2,
+    "titre": "Bad Day",
+    "semaines": 2
+   },
+   {
+    "rang": 3,
+    "titre": "Give Me Some Sugah",
+    "semaines": 1
+   },
+   {
+    "rang": 4,
+    "titre": "Les blagues de Toto",
+    "semaines": 1
+   },
+   {
+    "rang": 5,
+    "titre": "Frostbite",
+    "semaines": 2
+   },
+   {
+    "rang": 6,
+    "titre": "Les blagues de Toto 2 - Classe verte",
+    "semaines": 1
+   },
+   {
+    "rang": 7,
+    "titre": "Permafrost",
+    "semaines": 1
+   },
+   {
+    "rang": 8,
+    "titre": "Sweet Sixty",
+    "semaines": 1
+   },
+   {
+    "rang": 9,
+    "titre": "Dr. Seuss' The Grinch",
+    "semaines": 25
+   },
+   {
+    "rang": 10,
+    "titre": "Dune: Part Two",
+    "semaines": 1
+   }
+  ],
+  "series": [
+   {
+    "rang": 1,
+    "titre": "François Damiens' Hidden Camera Pranks",
+    "semaines": 1
+   },
+   {
+    "rang": 2,
+    "titre": "The Cage",
+    "semaines": 1
+   },
+   {
+    "rang": 3,
+    "titre": "The Murder of JonBenét Ramsey",
+    "semaines": 2
+   },
+   {
+    "rang": 4,
+    "titre": "Grifters",
+    "semaines": 1
+   },
+   {
+    "rang": 5,
+    "titre": "Trinity",
+    "semaines": 3
+   },
+   {
+    "rang": 6,
+    "titre": "From",
+    "semaines": 4
+   },
+   {
+    "rang": 9,
+    "titre": "Pride and Prejudice",
+    "semaines": 3
+   },
+   {
+    "rang": 10,
+    "titre": "The Hunting Wives",
+    "semaines": 3
+   }
+  ]
+ },
+ "prime": {
+  "semaine": "December 14-20",
+  "films": [
+   {
+    "rang": 1,
+    "titre": "The Man with the Bag",
+    "autres": []
+   },
+   {
+    "rang": 2,
+    "titre": "Clashing Through the Snow",
+    "autres": []
+   },
+   {
+    "rang": 3,
+    "titre": "Red One",
+    "autres": []
+   },
+   {
+    "rang": 4,
+    "titre": "Nayyi Navelli",
+    "autres": []
+   },
+   {
+    "rang": 5,
+    "titre": "Oh. What. Fun.",
+    "autres": []
+   },
+   {
+    "rang": 6,
+    "titre": "The Beast",
+    "autres": []
+   },
+   {
+    "rang": 7,
+    "titre": "Candy Cane Lane",
+    "autres": []
+   },
+   {
+    "rang": 8,
+    "titre": "Project Hail Mary",
+    "autres": []
+   },
+   {
+    "rang": 9,
+    "titre": "The Mongoose",
+    "autres": []
+   },
+   {
+    "rang": 10,
+    "titre": "The Love Hypothesis",
+    "autres": []
+   }
+  ],
+  "series": [
+   {
+    "rang": 1,
+    "titre": "Maxton Hall—The World Between Us",
+    "autres": [
+     "Maxton Hall—Die Welt zwischen uns"
+    ]
+   },
+   {
+    "rang": 2,
+    "titre": "Beast Games",
+    "autres": []
+   },
+   {
+    "rang": 3,
+    "titre": "The Lord of the Rings: The Rings of Power",
+    "autres": []
+   },
+   {
+    "rang": 4,
+    "titre": "Reacher",
+    "autres": []
+   },
+   {
+    "rang": 5,
+    "titre": "Blade Runner 2099",
+    "autres": []
+   },
+   {
+    "rang": 6,
+    "titre": "The Chosen",
+    "autres": []
+   },
+   {
+    "rang": 7,
+    "titre": "Panchayat",
+    "autres": []
+   },
+   {
+    "rang": 8,
+    "titre": "Campus Drivers",
+    "autres": []
+   },
+   {
+    "rang": 9,
+    "titre": "Off Campus",
+    "autres": []
+   },
+   {
+    "rang": 10,
+    "titre": "The Terminal List",
+    "autres": []
+   }
+  ]
+ }
+}
