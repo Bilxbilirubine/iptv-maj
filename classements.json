@@ -1,0 +1,203 @@
+{
+ "netflix": {
+  "semaine": "2026-12-27",
+  "films": [
+   {
+    "rang": 1,
+    "titre": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "semaines": 1
+   },
+   {
+    "rang": 2,
+    "titre": "Give Me Some Sugah",
+    "semaines": 2
+   },
+   {
+    "rang": 3,
+    "titre": "Proxies",
+    "semaines": 3
+   },
+   {
+    "rang": 4,
+    "titre": "Astérix Et Obélix: Au Service De Sa Majesté",
+    "semaines": 1
+   },
+   {
+    "rang": 5,
+    "titre": "Dune",
+    "semaines": 2
+   },
+   {
+    "rang": 6,
+    "titre": "Ray Gunn",
+    "semaines": 1
+   },
+   {
+    "rang": 7,
+    "titre": "Les blagues de Toto",
+    "semaines": 2
+   },
+   {
+    "rang": 8,
+    "titre": "Dr. Seuss' The Grinch",
+    "semaines": 26
+   },
+   {
+    "rang": 9,
+    "titre": "Les blagues de Toto 2 - Classe verte",
+    "semaines": 2
+   },
+   {
+    "rang": 10,
+    "titre": "Dune: Part Two",
+    "semaines": 2
+   }
+  ],
+  "series": [
+   {
+    "rang": 1,
+    "titre": "François Damiens' Hidden Camera Pranks",
+    "semaines": 2
+   },
+   {
+    "rang": 2,
+    "titre": "The Cage",
+    "semaines": 2
+   },
+   {
+    "rang": 3,
+    "titre": "Emily in Paris",
+    "semaines": 1
+   },
+   {
+    "rang": 4,
+    "titre": "From",
+    "semaines": 5
+   },
+   {
+    "rang": 5,
+    "titre": "Hide and See!",
+    "semaines": 1
+   },
+   {
+    "rang": 6,
+    "titre": "The Murder of JonBenét Ramsey",
+    "semaines": 3
+   },
+   {
+    "rang": 10,
+    "titre": "Grifters",
+    "semaines": 2
+   }
+  ]
+ },
+ "prime": {
+  "semaine": "December 21-27",
+  "films": [
+   {
+    "rang": 1,
+    "titre": "The Man with the Bag",
+    "autres": []
+   },
+   {
+    "rang": 2,
+    "titre": "Verity",
+    "autres": []
+   },
+   {
+    "rang": 3,
+    "titre": "Red One",
+    "autres": []
+   },
+   {
+    "rang": 4,
+    "titre": "Clashing Through the Snow",
+    "autres": []
+   },
+   {
+    "rang": 5,
+    "titre": "AML S5 Presents: Rosalía",
+    "autres": []
+   },
+   {
+    "rang": 6,
+    "titre": "Oh. What. Fun.",
+    "autres": []
+   },
+   {
+    "rang": 7,
+    "titre": "Nayyi Navelli",
+    "autres": []
+   },
+   {
+    "rang": 8,
+    "titre": "Candy Cane Lane",
+    "autres": []
+   },
+   {
+    "rang": 9,
+    "titre": "Project Hail Mary",
+    "autres": []
+   },
+   {
+    "rang": 10,
+    "titre": "The Beast",
+    "autres": []
+   }
+  ],
+  "series": [
+   {
+    "rang": 1,
+    "titre": "Maxton Hall—The World Between Us",
+    "autres": [
+     "Maxton Hall—Die Welt zwischen uns"
+    ]
+   },
+   {
+    "rang": 2,
+    "titre": "Beast Games",
+    "autres": []
+   },
+   {
+    "rang": 3,
+    "titre": "The Lord of the Rings: The Rings of Power",
+    "autres": []
+   },
+   {
+    "rang": 4,
+    "titre": "Reacher",
+    "autres": []
+   },
+   {
+    "rang": 5,
+    "titre": "Blade Runner 2099",
+    "autres": []
+   },
+   {
+    "rang": 6,
+    "titre": "The Chosen",
+    "autres": []
+   },
+   {
+    "rang": 7,
+    "titre": "Panchayat",
+    "autres": []
+   },
+   {
+    "rang": 8,
+    "titre": "Off Campus",
+    "autres": []
+   },
+   {
+    "rang": 9,
+    "titre": "Nine to Six",
+    "autres": []
+   },
+   {
+    "rang": 10,
+    "titre": "Call Me Bae",
+    "autres": []
+   }
+  ]
+ }
+}
